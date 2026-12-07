@@ -1,0 +1,29 @@
+{
+  "name": "yvetteugc09-ai-marketing-skills",
+  "owner": {
+    "name": "Yvette",
+    "url": "https://github.com/yvetteugc09-ai"
+  },
+  "description": "Marketing skills collection adapted for Grok Build from the MIT-licensed marketingskills project.",
+  "plugins": [
+    {
+      "name": "marketing-skills",
+      "description": "A comprehensive marketing skill library covering positioning, content, social, SEO, CRO, paid ads, analytics, and growth.",
+      "version": "2.14.47",
+      "category": "marketing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/yvetteugc09-ai/marketingskills.git"
+      },
+      "homepage": "https://github.com/coreyhaines31/marketingskills",
+      "keywords": [
+        "marketing",
+        "social media",
+        "creative strategy",
+        "growth",
+        "SEO",
+        "CRO"
+      ]
+    }
+  ]
+}
