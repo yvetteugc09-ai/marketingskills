@@ -13,7 +13,8 @@
       "category": "marketing",
       "source": {
         "source": "url",
-        "url": "https://github.com/yvetteugc09-ai/marketingskills.git"
+        "url": "https://github.com/yvetteugc09-ai/marketingskills.git",
+        "sha": "be7fd637b41ffbe0c3dcf541c8979bb6097a20fa"
       },
       "homepage": "https://github.com/coreyhaines31/marketingskills",
       "keywords": [
